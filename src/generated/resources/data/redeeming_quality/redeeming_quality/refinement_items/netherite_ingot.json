@@ -1,0 +1,15 @@
+{
+  "Attributes": [
+    "minecraft:generic.attack_damage",
+    "minecraft:generic.attack_knockback"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:netherite_ingot"
+  },
+  "Title": "Hell-Forged",
+  "Values": [
+    1.0,
+    1.0
+  ]
+}

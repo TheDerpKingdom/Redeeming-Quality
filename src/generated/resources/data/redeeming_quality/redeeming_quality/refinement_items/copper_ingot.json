@@ -1,0 +1,13 @@
+{
+  "Attributes": [
+    "minecraft:player.block_break_speed"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:copper_ingot"
+  },
+  "Title": "Copper-Lined",
+  "Values": [
+    0.05
+  ]
+}

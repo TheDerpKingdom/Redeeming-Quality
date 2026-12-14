@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:player.sneaking_speed"
+  ],
+  "ArmorValue": 0.15,
+  "AttackAttributes": [
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "AttackValue": 0.15,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage"
+  ],
+  "OtherValue": 0.15,
+  "Title": "Rusty",
+  "ToolAttribute": [
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ToolValue": 0.15,
+  "maxPoints": 3,
+  "minPoints": 0
+}

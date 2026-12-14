@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.gravity",
+    "minecraft:generic.fall_damage_multiplier"
+  ],
+  "ArmorValue": -0.45,
+  "AttackAttributes": [
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.armor"
+  ],
+  "AttackValue": 0.45,
+  "OtherAttribute": [
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.armor"
+  ],
+  "OtherValue": 0.45,
+  "Title": "Cryogenic",
+  "ToolAttribute": [
+    "minecraft:generic.luck",
+    "minecraft:player.block_break_speed"
+  ],
+  "ToolValue": 0.45,
+  "maxPoints": 12,
+  "minPoints": 9
+}

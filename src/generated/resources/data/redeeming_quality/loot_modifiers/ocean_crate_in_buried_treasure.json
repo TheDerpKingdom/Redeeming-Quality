@@ -1,0 +1,14 @@
+{
+  "type": "redeeming_quality:add_item",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/buried_treasure"
+    },
+    {
+      "chance": 0.35,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "redeeming_quality:ocean_crate"
+}

@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.movement_speed"
+  ],
+  "ArmorValue": 0.05,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed"
+  ],
+  "AttackValue": 0.05,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed"
+  ],
+  "OtherValue": 0.05,
+  "Title": "Seedling",
+  "ToolAttribute": [
+    "minecraft:player.block_break_speed"
+  ],
+  "ToolValue": 0.05,
+  "maxPoints": 3,
+  "minPoints": 0
+}

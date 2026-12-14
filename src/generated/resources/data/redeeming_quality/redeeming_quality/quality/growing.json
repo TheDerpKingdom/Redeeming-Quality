@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.movement_speed"
+  ],
+  "ArmorValue": 0.15,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed"
+  ],
+  "AttackValue": 0.15,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed"
+  ],
+  "OtherValue": 0.15,
+  "Title": "Growing",
+  "ToolAttribute": [
+    "minecraft:player.block_break_speed"
+  ],
+  "ToolValue": 0.15,
+  "maxPoints": 8,
+  "minPoints": 4
+}

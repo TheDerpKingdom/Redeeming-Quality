@@ -1,0 +1,26 @@
+{
+  "Ability": "living_wood",
+  "ArmorAttribute": [
+    "minecraft:generic.movement_speed",
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ArmorValue": 0.5,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed",
+    "minecraft:generic.movement_speed"
+  ],
+  "AttackValue": 0.5,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed",
+    "minecraft:generic.movement_speed"
+  ],
+  "OtherValue": 0.5,
+  "Title": "Living",
+  "ToolAttribute": [
+    "minecraft:player.block_break_speed",
+    "minecraft:player.mining_efficiency"
+  ],
+  "ToolValue": 0.5,
+  "maxPoints": 20,
+  "minPoints": 13
+}

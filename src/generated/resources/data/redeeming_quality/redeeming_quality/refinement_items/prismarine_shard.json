@@ -1,0 +1,13 @@
+{
+  "Attributes": [
+    "minecraft:generic.oxygen_bonus"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:prismarine_shard"
+  },
+  "Title": "Aquadynamic",
+  "Values": [
+    0.75
+  ]
+}

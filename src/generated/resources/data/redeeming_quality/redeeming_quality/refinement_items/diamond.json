@@ -1,0 +1,15 @@
+{
+  "Attributes": [
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.armor"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:diamond"
+  },
+  "Title": "Royal",
+  "Values": [
+    2.0,
+    3.0
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Attributes": [
+    "minecraft:generic.attack_speed"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:gold_ingot"
+  },
+  "Title": "Golden",
+  "Values": [
+    0.5
+  ]
+}

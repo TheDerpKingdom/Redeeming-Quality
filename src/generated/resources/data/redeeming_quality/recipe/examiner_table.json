@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CWC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "redeeming_quality:examiner_table"
+  }
+}

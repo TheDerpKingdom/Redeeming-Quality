@@ -1,0 +1,26 @@
+{
+  "Ability": "roots",
+  "ArmorAttribute": [
+    "minecraft:generic.movement_speed",
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ArmorValue": 0.25,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed",
+    "minecraft:generic.movement_speed"
+  ],
+  "AttackValue": 0.25,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed",
+    "minecraft:generic.movement_speed"
+  ],
+  "OtherValue": 0.25,
+  "Title": "Rooted",
+  "ToolAttribute": [
+    "minecraft:player.block_break_speed",
+    "minecraft:player.mining_efficiency"
+  ],
+  "ToolValue": 0.25,
+  "maxPoints": 12,
+  "minPoints": 9
+}

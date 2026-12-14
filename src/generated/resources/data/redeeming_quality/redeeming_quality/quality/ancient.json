@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:player.sneaking_speed"
+  ],
+  "ArmorValue": 0.3,
+  "AttackAttributes": [
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "AttackValue": 0.3,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage"
+  ],
+  "OtherValue": 0.3,
+  "Title": "Ancient",
+  "ToolAttribute": [
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ToolValue": 0.3,
+  "maxPoints": 8,
+  "minPoints": 4
+}

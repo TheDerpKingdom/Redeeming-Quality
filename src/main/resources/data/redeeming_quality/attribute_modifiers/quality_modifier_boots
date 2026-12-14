@@ -1,0 +1,7 @@
+{
+  "id": "redeeming_quality:quality_modifier_boot",
+  "type": "redeeming_quality:boot_quality_modifier",
+  "amount": 1.0,
+  "operation": "add_multiply_base",
+  "slot": "feet"
+}

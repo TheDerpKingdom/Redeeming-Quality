@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "redeeming_quality:block/examiner_table_bottom",
+    "east": "redeeming_quality:block/examiner_table_side",
+    "north": "redeeming_quality:block/examiner_table_side",
+    "particle": "redeeming_quality:block/examiner_table_side",
+    "south": "redeeming_quality:block/examiner_table_side",
+    "up": "redeeming_quality:block/examiner_table_top",
+    "west": "redeeming_quality:block/examiner_table_side"
+  }
+}

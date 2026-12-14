@@ -1,0 +1,23 @@
+{
+  "entries": [
+    "redeeming_quality:dirt_covered_item_in_trail_ruins",
+    "redeeming_quality:dirt_covered_item_in_spawn_chest",
+    "redeeming_quality:dirt_covered_item_in_cartographer_house",
+    "redeeming_quality:dirt_covered_item_in_pillager_outpost",
+    "redeeming_quality:dirt_covered_item_in_ground",
+    "redeeming_quality:crack_geode_in_mineshaft",
+    "redeeming_quality:crack_geode_in_trial_chamber",
+    "redeeming_quality:crack_geode_in_jungle_temple",
+    "redeeming_quality:crack_geode_in_simple_dungeon",
+    "redeeming_quality:frozen_item_in_igloo",
+    "redeeming_quality:frozen_item_in_ancient_icebox",
+    "redeeming_quality:fossilized_item_in_desert_pyramid_sand",
+    "redeeming_quality:fossilized_item_in_desert_pyramid_chest",
+    "redeeming_quality:ocean_crate_in_buried_treasure",
+    "redeeming_quality:ocean_crate_in_underwater_ruins_big",
+    "redeeming_quality:ocean_crate_in_underwater_ruins_small",
+    "redeeming_quality:ocean_crate_in_shipwreck",
+    "redeeming_quality:ocean_crate_in_sea"
+  ],
+  "replace": false
+}

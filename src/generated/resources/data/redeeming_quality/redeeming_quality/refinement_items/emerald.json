@@ -1,0 +1,15 @@
+{
+  "Attributes": [
+    "minecraft:player.block_interaction_range",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  },
+  "Title": "Envious",
+  "Values": [
+    2.0,
+    2.0
+  ]
+}

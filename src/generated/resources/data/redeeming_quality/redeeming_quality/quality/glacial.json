@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.gravity",
+    "minecraft:generic.fall_damage_multiplier"
+  ],
+  "ArmorValue": -0.75,
+  "AttackAttributes": [
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.armor"
+  ],
+  "AttackValue": 0.75,
+  "OtherAttribute": [
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.armor"
+  ],
+  "OtherValue": 0.75,
+  "Title": "Glacial",
+  "ToolAttribute": [
+    "minecraft:generic.luck",
+    "minecraft:player.block_break_speed"
+  ],
+  "ToolValue": 0.75,
+  "maxPoints": 20,
+  "minPoints": 13
+}

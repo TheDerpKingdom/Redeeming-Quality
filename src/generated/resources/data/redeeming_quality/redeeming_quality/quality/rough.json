@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.armor"
+  ],
+  "ArmorValue": 0.15,
+  "AttackAttributes": [
+    "minecraft:generic.attack_damage"
+  ],
+  "AttackValue": 0.15,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage"
+  ],
+  "OtherValue": 0.15,
+  "Title": "Rough",
+  "ToolAttribute": [
+    "minecraft:player.block_interaction_range"
+  ],
+  "ToolValue": 0.15,
+  "maxPoints": 3,
+  "minPoints": 0
+}

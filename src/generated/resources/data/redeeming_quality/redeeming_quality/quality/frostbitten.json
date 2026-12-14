@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.gravity"
+  ],
+  "ArmorValue": -0.15,
+  "AttackAttributes": [
+    "minecraft:generic.armor_toughness"
+  ],
+  "AttackValue": 0.15,
+  "OtherAttribute": [
+    "minecraft:generic.armor_toughness"
+  ],
+  "OtherValue": 0.15,
+  "Title": "Frostbitten",
+  "ToolAttribute": [
+    "minecraft:generic.luck"
+  ],
+  "ToolValue": 0.15,
+  "maxPoints": 3,
+  "minPoints": 0
+}

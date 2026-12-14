@@ -1,0 +1,26 @@
+{
+  "Ability": "precision",
+  "ArmorAttribute": [
+    "minecraft:generic.armor",
+    "minecraft:generic.armor_toughness"
+  ],
+  "ArmorValue": 0.45,
+  "AttackAttributes": [
+    "minecraft:generic.attack_damage",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "AttackValue": 0.45,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "OtherValue": 0.45,
+  "Title": "Geometric",
+  "ToolAttribute": [
+    "minecraft:player.block_interaction_range",
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ToolValue": 0.45,
+  "maxPoints": 12,
+  "minPoints": 9
+}

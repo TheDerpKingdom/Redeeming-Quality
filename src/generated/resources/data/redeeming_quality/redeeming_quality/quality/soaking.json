@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.water_movement_efficiency"
+  ],
+  "ArmorValue": 0.15,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed"
+  ],
+  "AttackValue": 0.15,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed"
+  ],
+  "OtherValue": 0.15,
+  "Title": "Soaking",
+  "ToolAttribute": [
+    "minecraft:player.submerged_mining_speed"
+  ],
+  "ToolValue": 0.15,
+  "maxPoints": 3,
+  "minPoints": 0
+}

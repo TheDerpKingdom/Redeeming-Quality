@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:player.sneaking_speed",
+    "minecraft:generic.step_height"
+  ],
+  "ArmorValue": 0.75,
+  "AttackAttributes": [
+    "minecraft:player.sweeping_damage_ratio",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "AttackValue": 0.75,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage",
+    "minecraft:generic.luck"
+  ],
+  "OtherValue": 0.75,
+  "Title": "Prehistoric",
+  "ToolAttribute": [
+    "minecraft:generic.safe_fall_distance",
+    "minecraft:generic.luck"
+  ],
+  "ToolValue": 0.75,
+  "maxPoints": 20,
+  "minPoints": 13
+}

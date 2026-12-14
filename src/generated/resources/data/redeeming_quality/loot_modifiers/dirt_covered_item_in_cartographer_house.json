@@ -1,0 +1,14 @@
+{
+  "type": "redeeming_quality:add_item",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/village/village_cartographer"
+    },
+    {
+      "chance": 0.15,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "redeeming_quality:dirt_covered_item"
+}

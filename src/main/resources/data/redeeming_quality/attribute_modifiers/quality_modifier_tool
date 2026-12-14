@@ -1,0 +1,7 @@
+{
+  "id": "redeeming_quality:quality_modifier",
+  "type": "redeeming_quality:item_quality_modifier",
+  "amount": 1.0,
+  "operation": "add_multiply_base",
+  "slot": "mainhand"
+}

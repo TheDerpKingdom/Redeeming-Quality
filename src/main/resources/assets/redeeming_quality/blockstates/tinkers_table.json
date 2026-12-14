@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "amethyst=0": {
+      "model": "redeeming_quality:block/tinkers_table"
+    },
+    "amethyst=1": {
+      "model": "redeeming_quality:block/tinkers_table_lvl-1"
+    },
+    "amethyst=2": {
+      "model": "redeeming_quality:block/tinkers_table_lvl-2"
+    },
+    "amethyst=3": {
+      "model": "redeeming_quality:block/tinkers_table_lvl-3"
+    },
+    "amethyst=4": {
+      "model": "redeeming_quality:block/tinkers_table_lvl-4"
+    }
+  }
+}

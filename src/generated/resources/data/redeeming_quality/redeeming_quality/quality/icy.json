@@ -1,0 +1,22 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.gravity"
+  ],
+  "ArmorValue": -0.3,
+  "AttackAttributes": [
+    "minecraft:generic.armor_toughness"
+  ],
+  "AttackValue": 0.3,
+  "OtherAttribute": [
+    "minecraft:generic.armor_toughness"
+  ],
+  "OtherValue": 0.3,
+  "Title": "Icy",
+  "ToolAttribute": [
+    "minecraft:generic.luck"
+  ],
+  "ToolValue": 0.3,
+  "maxPoints": 8,
+  "minPoints": 4
+}

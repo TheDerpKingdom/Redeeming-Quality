@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:player.sneaking_speed",
+    "minecraft:generic.step_height"
+  ],
+  "ArmorValue": 0.45,
+  "AttackAttributes": [
+    "minecraft:player.sweeping_damage_ratio",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "AttackValue": 0.45,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage",
+    "minecraft:generic.luck"
+  ],
+  "OtherValue": 0.45,
+  "Title": "Hallowed",
+  "ToolAttribute": [
+    "minecraft:generic.safe_fall_distance",
+    "minecraft:generic.luck"
+  ],
+  "ToolValue": 0.45,
+  "maxPoints": 12,
+  "minPoints": 9
+}

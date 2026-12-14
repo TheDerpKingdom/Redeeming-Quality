@@ -1,0 +1,13 @@
+{
+  "Attributes": [
+    "minecraft:generic.armor"
+  ],
+  "SourceItem": {
+    "count": 1,
+    "id": "minecraft:iron_ingot"
+  },
+  "Title": "Iron-Plated",
+  "Values": [
+    0.5
+  ]
+}

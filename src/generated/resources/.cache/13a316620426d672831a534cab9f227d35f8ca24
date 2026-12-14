@@ -1,0 +1,5 @@
+// 1.21.1	2026-12-06T04:15:03.4301475	Tags for minecraft:item mod id redeeming_quality
+db1e03703684ff6ecc870c39cf9dca92dce328d5 data/redeeming_quality/tags/item/armor.json
+a5ebae8fc2ed928851526a9d74aadef000363769 data/redeeming_quality/tags/item/refinable.json
+0c58625a42b79412cbe0396c156fff2e3db0f45b data/redeeming_quality/tags/item/tools.json
+e6756cdd6fb03cf772eba210ae3f93335e83dcd6 data/redeeming_quality/tags/item/weapons.json

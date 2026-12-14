@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.water_movement_efficiency",
+    "minecraft:generic.oxygen_bonus"
+  ],
+  "ArmorValue": 0.75,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed",
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "AttackValue": 0.75,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed",
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "OtherValue": 0.75,
+  "Title": "Alantic",
+  "ToolAttribute": [
+    "minecraft:player.submerged_mining_speed",
+    "minecraft:generic.water_movement_efficiency"
+  ],
+  "ToolValue": 0.75,
+  "maxPoints": 20,
+  "minPoints": 13
+}

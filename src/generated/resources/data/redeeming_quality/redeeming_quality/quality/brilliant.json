@@ -1,0 +1,26 @@
+{
+  "Ability": "crystalized",
+  "ArmorAttribute": [
+    "minecraft:generic.armor",
+    "minecraft:generic.armor_toughness"
+  ],
+  "ArmorValue": 0.75,
+  "AttackAttributes": [
+    "minecraft:generic.attack_damage",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "AttackValue": 0.75,
+  "OtherAttribute": [
+    "minecraft:generic.attack_damage",
+    "minecraft:player.entity_interaction_range"
+  ],
+  "OtherValue": 0.75,
+  "Title": "Brilliant",
+  "ToolAttribute": [
+    "minecraft:player.block_interaction_range",
+    "minecraft:generic.safe_fall_distance"
+  ],
+  "ToolValue": 0.75,
+  "maxPoints": 20,
+  "minPoints": 13
+}

@@ -1,0 +1,26 @@
+{
+  "Ability": "",
+  "ArmorAttribute": [
+    "minecraft:generic.water_movement_efficiency",
+    "minecraft:generic.oxygen_bonus"
+  ],
+  "ArmorValue": 0.45,
+  "AttackAttributes": [
+    "minecraft:generic.attack_speed",
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "AttackValue": 0.45,
+  "OtherAttribute": [
+    "minecraft:generic.attack_speed",
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "OtherValue": 0.45,
+  "Title": "Aquatic",
+  "ToolAttribute": [
+    "minecraft:player.submerged_mining_speed",
+    "minecraft:generic.water_movement_efficiency"
+  ],
+  "ToolValue": 0.45,
+  "maxPoints": 12,
+  "minPoints": 9
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "GG",
+    "WW",
+    "WW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "redeeming_quality:tinkers_table"
+  }
+}
