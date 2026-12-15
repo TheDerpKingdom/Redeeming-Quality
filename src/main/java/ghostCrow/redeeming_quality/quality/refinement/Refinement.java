@@ -22,7 +22,7 @@ public record Refinement(String Title, ItemStack SourceItem,
                     ItemStack.CODEC.fieldOf("SourceItem").forGetter(Refinement::SourceItem),
                     Attribute.CODEC.listOf().fieldOf("Attributes").forGetter(Refinement::Attributes),
                     Codec.FLOAT.listOf().fieldOf("Values").forGetter(Refinement::Values),
-                    Codec.STRING.fieldOf("Title").forGetter(Refinement::Type)
+                    Codec.STRING.fieldOf("Type").forGetter(Refinement::Type)
             ).apply(refinement, Refinement::new) //Organize as Written in record's ()
     );
 

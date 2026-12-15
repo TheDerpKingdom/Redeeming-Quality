@@ -7,6 +7,7 @@
     "id": "minecraft:copper_ingot"
   },
   "Title": "Copper-Lined",
+  "Type": "Multiplied",
   "Values": [
     0.05
   ]

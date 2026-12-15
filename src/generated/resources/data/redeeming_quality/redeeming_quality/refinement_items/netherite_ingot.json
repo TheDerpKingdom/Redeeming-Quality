@@ -8,6 +8,7 @@
     "id": "minecraft:netherite_ingot"
   },
   "Title": "Hell-Forged",
+  "Type": "Multiplied",
   "Values": [
     1.0,
     1.0

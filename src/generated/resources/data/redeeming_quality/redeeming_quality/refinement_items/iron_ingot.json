@@ -7,6 +7,7 @@
     "id": "minecraft:iron_ingot"
   },
   "Title": "Iron-Plated",
+  "Type": "Multiplied",
   "Values": [
     0.5
   ]
